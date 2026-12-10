@@ -31,9 +31,11 @@ function Home() {
               </h1>
 
               <div className="hero-subtitle">
-                <span className="purple">MERN Stack Developer</span>
+                <span className="purple">Mobile App Engineer</span>
                 <span className="hero-divider">•</span>
-                <span className="purple">React Native Developer</span>
+                <span className="purple">MERN Stack Engineer</span>
+                <span className="hero-divider">•</span>
+                <span className="purple">AI Agent Engineer</span>
               </div>
 
               <div className="typewriter-container">

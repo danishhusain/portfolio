@@ -5,49 +5,62 @@ import { MdLocationOn, MdDateRange } from "react-icons/md";
 
 const experiences = [
   {
-    company: "Upcodo Digital",
+    company: "UpCodo Digital",
     role: "MERN Stack & React Native Developer",
     location: "Noida, India",
     duration: "Mar 2026 – Present",
     current: true,
+    highlights: [
+      "Delivered 8+ cross-platform apps for healthcare, fintech, and education clients, releasing each to both Android and iOS stores.",
+      "Integrated Firebase push notifications into 3 production apps, re-engaging users with real-time alerts.",
+    ],
     projects: [
+      {
+        name: "Learn Gurbani Sangeet — Music Education",
+        tech: ["Next.js", "Capacitor", "Stripe", "Android & iOS"],
+        points: [
+          "Launched on 2 platforms from 1 Next.js codebase via Capacitor, reaching 5,000+ installs with Stripe subscriptions.",
+          "Created 6 learning features: courses, a Shabad library, audio and video lessons, PDF notations, a practice tracker, and a community forum.",
+        ],
+      },
       {
         name: "BedaHealth — Healthcare",
         tech: ["React Native", "Expo", "REST APIs", "Push Notifications"],
         points: [
-          "Built healthcare workflows for patients and doctors including OTP authentication, role-based onboarding, appointments, and OPD management.",
-          "Integrated API-driven workflows and push notifications for real-time healthcare communications.",
+          "Built in React Native (Expo) for 2 user roles, letting patients book appointments and doctors manage OPD in one app.",
         ],
       },
       {
-        name: "OneClick — Cashback & Affiliate Commerce",
-        tech: ["React Native", "Redux Toolkit", "REST APIs", "Cashback Tracking"],
+        name: "CryptoPremium — Fintech",
+        tech: ["React Native", "react-native-iap", "Email OTP", "Price Alerts"],
         points: [
-          "Developed GCC-focused cashback commerce features including product discovery, multi-filter search, wishlist, cart, rewards, and user accounts.",
-          "Integrated REST APIs for secure authentication, product catalog, and accurate cashback tracking.",
+          "Engineered 3 core features: react-native-iap subscriptions, secure email OTP login, and real-time price alerts.",
         ],
       },
     ],
   },
   {
-    company: "XICOM Technologies Ltd.",
+    company: "XICOM Technologies",
     role: "MERN Stack & React Native Developer",
     location: "Delhi, India",
-    duration: "Apr 2025 – Jun 2025",
+    duration: "Apr 2025 – Mar 2026",
     current: false,
+    highlights: [
+      "Completed 4+ client projects, including BoxxDocks and GoHRGo, both published on Google Play.",
+    ],
     projects: [
       {
         name: "BoxxDocks — Logistics",
-        tech: ["React Native", "Barcode/QR Scanning", "Location Tracking"],
+        tech: ["React Native", "Barcode/QR Scanning", "Parcel Tracking"],
         points: [
-          "Developed delivery packet management and package-tracking workflows with scan-based status and location updates.",
+          "Shipped scan-based parcel tracking, updating each package's status at every scan.",
         ],
       },
       {
         name: "GoHRGo — HR Management",
-        tech: ["React Native", "REST APIs", "Workforce Management"],
+        tech: ["React Native", "REST APIs", "Attendance & Leave"],
         points: [
-          "Built workforce-management features covering employee attendance, leave tracking, and daily workforce operations.",
+          "Developed 2 HR modules (attendance and leave) for an employee-management app.",
         ],
       },
     ],
@@ -58,28 +71,36 @@ const experiences = [
     location: "Noida, India",
     duration: "Jun 2023 – Apr 2025",
     current: false,
+    highlights: [
+      "Produced 7+ React Native apps for e-commerce and delivery clients, 3 of which reached the Play Store.",
+    ],
     projects: [
       {
-        name: "E-Commerce Admin (Retailer App)",
-        tech: ["React Native", "Redux Toolkit", "REST APIs", "Order Calendar"],
+        name: "E-Commerce Retailer Admin App",
+        tech: ["React Native", "Redux Toolkit", "REST APIs", "Play Store"],
         points: [
-          "Built retailer-side e-commerce application from scratch to production deployment.",
-          "Implemented comprehensive CRUD workflows, Redux Toolkit state management, REST APIs, order management, and date-wise order tracking.",
+          "Architected a retailer admin app from scratch to Play Store release, covering product CRUD and date-wise orders.",
         ],
       },
       {
         name: "E-Commerce Customer App",
         tech: ["React Native", "Redux Toolkit", "Authentication", "Cart & Orders"],
         points: [
-          "Developed authentication, cart, and order-management workflows using React Native and Redux Toolkit.",
-          "Implemented full order lifecycle states: Pending, Delivered, Return, and Cancelled.",
+          "Designed login, cart, and order tracking across 4 order states (pending, delivered, returned, cancelled).",
+        ],
+      },
+      {
+        name: "Delivery & Food-Ordering Apps",
+        tech: ["React Native", "REST APIs", "Pincode Filtering"],
+        points: [
+          "Programmed 2 delivery and food-ordering apps with pincode-based filtering to match orders to nearby partners.",
         ],
       },
     ],
   },
   {
-    company: "KMR & Friends Pvt. Ltd. (SayHey)",
-    role: "React Native Developer",
+    company: "KMR And Friends (SayHey)",
+    role: "React Native Developer Intern",
     location: "Mumbai, India",
     duration: "Mar 2023 – Jun 2023",
     current: false,
@@ -88,7 +109,7 @@ const experiences = [
         name: "OnlyFootball — Sports & Fantasy App",
         tech: ["React Native", "react-native-gifted-chat", "Animations"],
         points: [
-          "Developed full application UI with an animated splash screen and dynamic in-app chat interface using React Native and react-native-gifted-chat.",
+          "Crafted the complete app UI in 3 months, including an animated splash screen and in-app chat.",
         ],
       },
     ],
@@ -122,6 +143,16 @@ function Experience() {
                     </span>
                   </div>
                 </div>
+
+                {exp.highlights && (
+                  <ul className="experience-points-list experience-highlights">
+                    {exp.highlights.map((h, hIdx) => (
+                      <li key={hIdx} className="experience-point-item">
+                        {h}
+                      </li>
+                    ))}
+                  </ul>
+                )}
 
                 <div className="experience-projects-container">
                   {exp.projects.map((proj, pIdx) => (

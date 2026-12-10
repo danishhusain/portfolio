@@ -5,10 +5,10 @@ import { FaGraduationCap, FaMapMarkerAlt, FaBriefcase, FaCode } from "react-icon
 
 function AboutCard() {
   const highlights = [
-    { icon: <FaBriefcase />, label: "Experience", value: "3+ Years in MERN & React Native" },
+    { icon: <FaBriefcase />, label: "Experience", value: "~4 Years · 15+ Apps Shipped" },
     { icon: <FaMapMarkerAlt />, label: "Location", value: "Delhi, India" },
     { icon: <FaGraduationCap />, label: "Education", value: "B.Tech CSE (Dr. RMLAU, Ayodhya)" },
-    { icon: <FaCode />, label: "Current Role", value: "Developer at Upcodo Digital" },
+    { icon: <FaCode />, label: "Current Role", value: "Developer at UpCodo Digital" },
   ];
 
   return (
@@ -38,9 +38,10 @@ function AboutCard() {
             <br />
             I am currently working as a{" "}
             <b className="purple">MERN Stack & React Native Developer</b> at{" "}
-            <b className="purple">Upcodo Digital</b>. With 3+ years in the
-            software industry, I have engineered scalable products across{" "}
-            <i>Healthcare, E-Commerce, Logistics, Fintech, and HR Tech</i>.
+            <b className="purple">UpCodo Digital</b>, Noida. In nearly 4 years I
+            have shipped 15+ apps, 8 of them live on Google Play and the App
+            Store, across{" "}
+            <i>Healthcare, Fintech, Education, E-Commerce, Logistics, and HR Tech</i>.
             <br />
             <br />
             Apart from coding, here are some things I enjoy:

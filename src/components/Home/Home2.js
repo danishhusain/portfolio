@@ -19,37 +19,40 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I am a passionate <b className="purple">MERN Stack</b> &{" "}
-              <b className="purple">React Native Developer</b> with over{" "}
-              <b className="purple">3+ years of experience</b> architecting and
-              shipping production-grade mobile applications and robust API-driven
-              backends. 🚀
+              I am a <b className="purple">Mobile App Engineer</b> with{" "}
+              <b className="purple">nearly 4 years of experience</b> shipping{" "}
+              <b className="purple">15+ React Native and MERN Stack apps</b>,{" "}
+              8 of them live on Google Play and the App Store, including one
+              with <b className="purple">5,000+ installs</b>. 🚀
               <br />
               <br />
               My core technical foundation includes:
               <i>
                 <b className="purple">
                   {" "}
-                  JavaScript (ES6+), TypeScript, React Native, React.js, Node.js, and Express.js.
+                  React Native, Expo, React.js, Next.js, TypeScript, Node.js, and Express.js.
                 </b>
               </i>
               <br />
               <br />
-              I specialize in end-to-end product engineering across{" "}
+              I specialize in{" "}
               <i>
                 <b className="purple">
-                  Healthcare, E-Commerce, Cashback Commerce, Logistics, and HR Management.
+                  subscriptions, payments, push notifications, and secure authentication
                 </b>
               </i>
+              , and have delivered apps for healthcare, fintech, education,
+              e-commerce, logistics, and HR clients.
               <br />
               <br />
-              I have hands-on experience designing scalable architectures with{" "}
-              <b className="purple">MongoDB, PostgreSQL, MySQL</b> and{" "}
-              <b className="purple">Firebase Firestore</b>, along with message
-              queueing and pub/sub pipelines using{" "}
+              On the backend I work with{" "}
+              <b className="purple">MongoDB, MySQL, PostgreSQL</b> and{" "}
+              <b className="purple">Firebase</b>, and I am currently expanding
+              into{" "}
               <i>
-                <b className="purple">Apache Kafka & RabbitMQ</b>.
-              </i>
+                <b className="purple">AI agent development</b>
+              </i>{" "}
+              with the OpenAI and Claude APIs, LangChain, and RAG.
             </p>
           </Col>
           <Col md={4} className="myAvtar">

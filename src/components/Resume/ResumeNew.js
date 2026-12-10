@@ -9,8 +9,7 @@ import { Document, Page, pdfjs } from "react-pdf";
 import "react-pdf/dist/esm/Page/AnnotationLayer.css";
 pdfjs.GlobalWorkerOptions.workerSrc = `//cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjs.version}/pdf.worker.min.js`;
 
-const resumeLink =
-  "https://drive.google.com/file/d/1hYuPtS0EKmP6qUnbTbKI2TDhkTcMcpQq/view?usp=sharing";
+const resumeFileName = "Danish_Razik_Resume.pdf";
 
 function ResumeNew() {
   const [width, setWidth] = useState(1200);
@@ -44,8 +43,8 @@ function ResumeNew() {
           <Row style={{ justifyContent: "center", position: "relative", marginBottom: "35px" }}>
             <Button
               variant="primary"
-              href={resumeLink}
-              target="_blank"
+              href={pdf}
+              download={resumeFileName}
               className="resume-download-btn"
             >
               <AiOutlineDownload style={{ marginRight: "8px", verticalAlign: "middle" }} />
@@ -74,7 +73,7 @@ function ResumeNew() {
             <Button
               variant="primary"
               href={pdf}
-              target="_blank"
+              download={resumeFileName}
               className="resume-download-btn"
             >
               <AiOutlineDownload style={{ marginRight: "8px", verticalAlign: "middle" }} />

@@ -4,20 +4,24 @@ import {
   SiVisualstudiocode,
   SiPostman,
   SiAndroidstudio,
-  SiFirebase,
+  SiXcode,
+  SiGit,
   SiGithub,
+  SiAppstore,
 } from "react-icons/si";
 import { FaApple, FaGooglePlay } from "react-icons/fa";
 
 function Toolstack() {
   const tools = [
     { icon: <SiVisualstudiocode />, name: "VS Code" },
-    { icon: <SiAndroidstudio />, name: "Android Studio" },
-    { icon: <FaApple />, name: "Apple App Store" },
-    { icon: <FaGooglePlay />, name: "Google Play Store" },
-    { icon: <SiPostman />, name: "Postman" },
-    { icon: <SiFirebase />, name: "Firebase" },
+    { icon: <SiGit />, name: "Git" },
     { icon: <SiGithub />, name: "GitHub" },
+    { icon: <SiPostman />, name: "Postman" },
+    { icon: <SiAndroidstudio />, name: "Android Studio" },
+    { icon: <SiXcode />, name: "Xcode" },
+    { icon: <FaGooglePlay />, name: "Google Play Console" },
+    { icon: <SiAppstore />, name: "App Store Connect" },
+    { icon: <FaApple />, name: "TestFlight" },
   ];
 
   return (

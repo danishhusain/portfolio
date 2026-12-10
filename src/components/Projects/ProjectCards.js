@@ -4,6 +4,15 @@ import Button from "react-bootstrap/Button";
 import Badge from "react-bootstrap/Badge";
 import { CgWebsite } from "react-icons/cg";
 import { BsGithub } from "react-icons/bs";
+import { FaApple, FaGooglePlay, FaAndroid } from "react-icons/fa";
+
+const linkIcons = {
+  play: FaGooglePlay,
+  appstore: FaApple,
+  apk: FaAndroid,
+  web: CgWebsite,
+  github: BsGithub,
+};
 
 function ProjectCards(props) {
   return (
@@ -37,6 +46,24 @@ function ProjectCards(props) {
         </Card.Text>
 
         <div className="project-actions-wrapper mt-auto pt-3">
+          {props.links &&
+            props.links.map((link, i) => {
+              const Icon = linkIcons[link.type] || CgWebsite;
+              return (
+                <Button
+                  key={link.href}
+                  variant={i === 0 ? "primary" : "outline-light"}
+                  href={link.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className={`project-btn ${i === 0 ? "" : "project-demo-btn"}`}
+                >
+                  <Icon style={{ marginRight: "6px", verticalAlign: "middle" }} />
+                  {link.label}
+                </Button>
+              );
+            })}
+
           {props.ghLink && (
             <Button
               variant="primary"
