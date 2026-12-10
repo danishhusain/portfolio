@@ -5,9 +5,8 @@ import Container from "react-bootstrap/Container";
 import logo from "../Assets/logo.png";
 import Button from "react-bootstrap/Button";
 import { Link, useLocation } from "react-router-dom";
-import { CgGitFork } from "react-icons/cg";
 import {
-  AiFillStar,
+  AiFillGithub,
   AiOutlineHome,
   AiOutlineFundProjectionScreen,
   AiOutlineUser,
@@ -108,10 +107,10 @@ function NavBar() {
                 target="_blank"
                 rel="noreferrer"
                 className="fork-btn-inner"
-                title="Star on GitHub"
+                title="GitHub profile"
+                aria-label="GitHub profile"
               >
-                <CgGitFork style={{ fontSize: "1.2em" }} />{" "}
-                <AiFillStar style={{ fontSize: "1.1em" }} />
+                <AiFillGithub style={{ fontSize: "1.25em", verticalAlign: "middle" }} />
               </Button>
             </Nav.Item>
           </Nav>
