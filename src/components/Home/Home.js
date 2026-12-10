@@ -46,6 +46,11 @@ function Home() {
                 <span className="purple">MERN Stack Engineer</span>
               </div>
 
+              <p className="hero-tagline">
+                I can independently build complete projects from scratch to{" "}
+                <span style={{ whiteSpace: "nowrap" }}>production-ready.</span>
+              </p>
+
               <p className="hero-pitch">
                 4 years shipping <b>React Native</b> and <b>MERN Stack</b> apps
                 to Google Play and the App Store, now learning to build{" "}

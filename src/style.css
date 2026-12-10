@@ -346,6 +346,15 @@ button:focus,
   color: rgba(192, 132, 252, 0.4);
 }
 
+.hero-tagline {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--text-primary);
+  max-width: 560px;
+  margin-bottom: 0.5rem;
+}
+
 .hero-pitch {
   font-size: 1.12rem;
   line-height: 1.7;
@@ -1379,4 +1388,12 @@ button:focus,
 .hero-contact-link:hover {
   color: var(--accent-purple) !important;
   border-bottom-color: currentColor;
+}
+
+@media (max-width: 767px) {
+  .hero-tagline {
+    font-size: 1.1rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
 }
