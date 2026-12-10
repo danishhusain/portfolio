@@ -13,8 +13,8 @@ import cryptoPremiumImg from "../../Assets/Projects/cryptoPremium.jpg";
 import boxxDocksImg from "../../Assets/Projects/boxxDocks.jpg";
 import goHrGoImg from "../../Assets/Projects/goHrGo.jpg";
 import ecommerceImg from "../../Assets/Projects/ecommerceDelivery.jpg";
-import oneClickImg from "../../Assets/Projects/Quizller.jpg";
-import theFounderImg from "../../Assets/Projects/codeEditor.png";
+import oneClickImg from "../../Assets/Projects/oneClick.jpg";
+import theFounderImg from "../../Assets/Projects/theFounder.jpg";
 import onlyfootballImg from "../../Assets/Projects/onlyfootball.jpg";
 import clothingAppImg from "../../Assets/Projects/clothingApp.jpg";
 
@@ -110,7 +110,6 @@ function Projects() {
       tags: ["Node.js", "Express.js", "MongoDB", "RBAC", "REST APIs"],
       description:
         "Employee-management backend with 5 REST API modules, including company, branch, employee, and attendance management, secured with role-based access control (RBAC).",
-      ghLink: "https://github.com/danishhusain",
     },
     {
       title: "OnlyFootball",
@@ -118,7 +117,6 @@ function Projects() {
       tags: ["Sports & Fantasy", "React Native", "Gifted Chat", "UI/UX"],
       description:
         "Fantasy sports app whose complete UI was built in 3 months, including an animated splash screen and in-app chat using react-native-gifted-chat.",
-      ghLink: "https://github.com/danishhusain",
     },
     {
       title: "OneClick",
@@ -126,7 +124,6 @@ function Projects() {
       tags: ["Cashback & Commerce", "React Native", "Redux Toolkit", "REST APIs"],
       description:
         "GCC-focused cashback and affiliate commerce mobile application with high-performance product discovery, advanced filtering, wishlist, cart, rewards, and real-time cashback tracking.",
-      ghLink: "https://github.com/danishhusain",
     },
     {
       title: "ClothingApp",

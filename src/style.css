@@ -1362,3 +1362,21 @@ button:focus,
   font-weight: 700;
   letter-spacing: -0.01em;
 }
+
+/* Hero: plain text link for contact, next to the two buttons */
+.hero-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 4px;
+  font-weight: 600;
+  color: var(--text-secondary) !important;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.hero-contact-link:hover {
+  color: var(--accent-purple) !important;
+  border-bottom-color: currentColor;
+}

@@ -5,7 +5,7 @@ import homeLogo from "../../Assets/home-main.svg";
 import Particle from "../Particle";
 import Home2 from "./Home2";
 import Type from "./Type";
-import { AiOutlineFundProjectionScreen } from "react-icons/ai";
+import { AiOutlineFundProjectionScreen, AiOutlineMail } from "react-icons/ai";
 import { CgFileDocument } from "react-icons/cg";
 import { FaRobot } from "react-icons/fa";
 
@@ -75,6 +75,9 @@ function Home() {
                   <CgFileDocument style={{ marginRight: "8px", verticalAlign: "middle" }} />
                   Resume
                 </Button>
+                <a href="mailto:danishrazik2001@gmail.com" className="hero-contact-link">
+                  <AiOutlineMail /> Get in touch
+                </a>
               </div>
 
               <div className="hero-stats">
