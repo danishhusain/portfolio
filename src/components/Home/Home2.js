@@ -23,7 +23,7 @@ function Home2() {
               <b className="purple">nearly 4 years of experience</b> shipping{" "}
               <b className="purple">15+ React Native and MERN Stack apps</b>,{" "}
               8 of them live on Google Play and the App Store, including one
-              with <b className="purple">5,000+ installs</b>. 🚀
+              with <b className="purple">5,000+ installs</b>.
               <br />
               <br />
               My core technical foundation includes:
