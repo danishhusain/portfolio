@@ -25,9 +25,10 @@ const experiences = [
       },
       {
         name: "BedaHealth — Healthcare",
-        tech: ["React Native", "Expo", "REST APIs", "Push Notifications"],
+        tech: ["React Native", "Expo", "Next.js", "REST APIs", "Push Notifications"],
         points: [
           "Built in React Native (Expo) for 2 user roles, letting patients book appointments and doctors manage OPD in one app.",
+          "Built the web app in Next.js.",
         ],
       },
       {

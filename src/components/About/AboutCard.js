@@ -5,7 +5,7 @@ import { FaGraduationCap, FaMapMarkerAlt, FaBriefcase, FaCode } from "react-icon
 
 function AboutCard() {
   const highlights = [
-    { icon: <FaBriefcase />, label: "Experience", value: "~4 Years · 15+ Apps Shipped" },
+    { icon: <FaBriefcase />, label: "Experience", value: "4 Years · 15+ Apps Shipped" },
     { icon: <FaMapMarkerAlt />, label: "Location", value: "Delhi, India" },
     { icon: <FaGraduationCap />, label: "Education", value: "B.Tech CSE (Dr. RMLAU, Ayodhya)" },
     { icon: <FaCode />, label: "Current Role", value: "Developer at UpCodo Digital" },

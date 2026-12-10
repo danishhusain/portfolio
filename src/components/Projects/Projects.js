@@ -63,9 +63,9 @@ function Projects() {
     {
       title: "BedaHealth",
       imgPath: bedaHealthImg,
-      tags: ["Healthcare", "React Native", "Expo", "Push Notifications"],
+      tags: ["Healthcare", "React Native", "Expo", "Next.js", "Push Notifications"],
       description:
-        "Healthcare app built in React Native (Expo) for 2 user roles, letting patients book appointments and doctors manage OPD in one app, with OTP authentication, role-based onboarding, and push notifications.",
+        "Healthcare app built in React Native (Expo) for 2 user roles, letting patients book appointments and doctors manage OPD in one app, with OTP authentication, role-based onboarding, and push notifications. The web app is built in Next.js.",
       links: [{ type: "web", label: "Website", href: LINKS.bedaHealth }],
     },
     {
