@@ -7,6 +7,16 @@ import Home2 from "./Home2";
 import Type from "./Type";
 import { AiOutlineFundProjectionScreen } from "react-icons/ai";
 import { CgFileDocument } from "react-icons/cg";
+import { FaRobot } from "react-icons/fa";
+
+const stats = [
+  { value: "4", label: "Years Experience" },
+  { value: "15+", label: "Apps Shipped" },
+  { value: "8", label: "Live on the Stores" },
+  { value: "5K+", label: "Installs" },
+];
+
+const learningStack = ["OpenAI API", "Claude API", "LangChain", "RAG"];
 
 function Home() {
   return (
@@ -34,11 +44,16 @@ function Home() {
                 <span className="purple">Mobile App Engineer</span>
                 <span className="hero-divider">•</span>
                 <span className="purple">MERN Stack Engineer</span>
-                <span className="hero-divider">•</span>
-                <span className="purple">AI Agent Engineer</span>
               </div>
 
+              <p className="hero-pitch">
+                4 years shipping <b>React Native</b> and <b>MERN Stack</b> apps
+                to Google Play and the App Store, now learning to build{" "}
+                <b>AI agents</b>.
+              </p>
+
               <div className="typewriter-container">
+                <span className="typewriter-prefix">I build</span>
                 <Type />
               </div>
 
@@ -61,15 +76,48 @@ function Home() {
                   Resume
                 </Button>
               </div>
+
+              <div className="hero-stats">
+                {stats.map((stat) => (
+                  <div key={stat.label} className="hero-stat">
+                    <span className="hero-stat-value">{stat.value}</span>
+                    <span className="hero-stat-label">{stat.label}</span>
+                  </div>
+                ))}
+              </div>
             </Col>
 
             <Col md={5} className="text-center home-image-col">
-              <img
-                src={homeLogo}
-                alt="Danish Razik - Developer"
-                className="img-fluid home-illustration"
-                style={{ maxHeight: "450px" }}
-              />
+              <div className="home-visual">
+                <img
+                  src={homeLogo}
+                  alt="Danish Razik - Developer"
+                  className="img-fluid home-illustration"
+                  style={{ maxHeight: "450px" }}
+                />
+
+                <div className="learning-card">
+                  <div className="learning-card-header">
+                    <span className="learning-card-icon">
+                      <FaRobot />
+                    </span>
+                    <div>
+                      <span className="learning-card-label">
+                        <span className="learning-card-pulse" />
+                        Currently learning
+                      </span>
+                      <span className="learning-card-title">Agentic AI</span>
+                    </div>
+                  </div>
+                  <div className="learning-card-chips">
+                    {learningStack.map((item) => (
+                      <span key={item} className="learning-chip">
+                        {item}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
             </Col>
           </Row>
         </Container>
