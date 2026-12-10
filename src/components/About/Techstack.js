@@ -16,7 +16,8 @@ import {
   SiJsonwebtokens,
   SiOpenai,
 } from "react-icons/si";
-import { BsStars } from "react-icons/bs";
+import { BsStars, BsChatSquareText, BsDiagram3 } from "react-icons/bs";
+import { MdManageSearch } from "react-icons/md";
 
 function Techstack() {
   const skills = [
@@ -36,20 +37,26 @@ function Techstack() {
     { icon: <SiFirebase />, name: "Firebase" },
     { icon: <SiStripe />, name: "Stripe" },
     { icon: <SiJsonwebtokens />, name: "JWT" },
-    { icon: <SiOpenai />, name: "OpenAI API" },
-    { icon: <BsStars />, name: "Claude API" },
   ];
 
-  return (
+  const agenticAiSkills = [
+    { icon: <SiOpenai />, name: "OpenAI API" },
+    { icon: <BsStars />, name: "Claude API" },
+    { icon: <BsDiagram3 />, name: "LangChain" },
+    { icon: <MdManageSearch />, name: "RAG" },
+    { icon: <BsChatSquareText />, name: "Prompt Engineering" },
+  ];
+
+  const renderGrid = (items) => (
     <Row className="justify-content-center techstack-grid pb-5">
-      {skills.map((skill, index) => (
+      {items.map((skill) => (
         <Col
           xs={6}
           sm={4}
           md={3}
           lg={2}
           className="tech-icons-col"
-          key={index}
+          key={skill.name}
         >
           <div className="tech-icons" title={skill.name}>
             <div className="tech-icon-svg">{skill.icon}</div>
@@ -58,6 +65,16 @@ function Techstack() {
         </Col>
       ))}
     </Row>
+  );
+
+  return (
+    <>
+      {renderGrid(skills)}
+      <h3 className="skills-subheading">
+        Agentic AI <span className="skills-subheading-note">· currently learning</span>
+      </h3>
+      {renderGrid(agenticAiSkills)}
+    </>
   );
 }
 

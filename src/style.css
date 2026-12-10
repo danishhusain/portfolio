@@ -1397,3 +1397,17 @@ button:focus,
     margin-right: auto;
   }
 }
+
+/* Skillset: small label above the agentic AI group */
+.skills-subheading {
+  color: var(--text-primary);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin: 0 0 22px;
+}
+
+.skills-subheading-note {
+  color: var(--text-muted);
+  font-weight: 500;
+}
